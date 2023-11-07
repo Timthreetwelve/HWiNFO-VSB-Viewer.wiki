@@ -8,9 +8,7 @@
 ### How to contribute
 If you would like to contribute to the Get My IP translation effort your help would certainly be appreciated. 👏 
 
-<!--
 If you have a question or feedback to share, I've enabled [Discussions](https://github.com/Timthreetwelve/GetMyIP/discussions) for this repository. 
--->
 
 ***
 
