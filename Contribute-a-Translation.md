@@ -10,6 +10,15 @@ If you would like to contribute to the Get My IP translation effort your help wo
 
 If you have a question or feedback to share, I've enabled [Discussions](https://github.com/Timthreetwelve/HWiNFO-VSB-Viewer/discussions) for this repository. 
 
+## New procedures as of 2023/11/12 
+To make this a smoother process for everyone involved, it has become necessary to create new procedures. 
+- Each new translation contribution or language file update must be associated with a pull request or a new translation issue.
+- Only one language file per PR or issue.
+- Before submitting a new translation or an updated language file, the file must be checked using the new Check Language File tool found [here](https://github.com/Timthreetwelve/CheckLanguageFile).
+- Updates to a language file will no longer be added to the bottom of the file. Instead, they will be done in place and **comments** will be added to the bottom of the language file. Adding updates to the bottom was leading to too many duplicate keys.
+- These comments will have a header record that will note when the change was made.
+- Changes to the language file will be noted in the comments. One comment per change.
+
 ***
 
 ### Pull Requests
