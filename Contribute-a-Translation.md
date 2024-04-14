@@ -3,6 +3,7 @@
 |:-------|:--:|:-----------:|
 |English|en-US|n/a|
 |Italian|it-IT|0.3.0|
+|Dutch|nl-NL|0.4.0|
 |_Your Language_|?|?|
 
 ### How to contribute
